@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+
+# Google credentials
+credentials.json
+credentials
+
+# Python
+__pycache__/
+*.pyc
+
+# Backups
+*.bak
+/old
+
+# Virtual environments
+venv/
+.venv/
